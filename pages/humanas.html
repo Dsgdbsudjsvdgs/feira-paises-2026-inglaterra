@@ -20,11 +20,18 @@
             <li><a href="matematica.html">Matemática</a></li>
             <li><a href="natureza.html">Natureza</a></li>
             <li><a href="tecnico.html">Técnico</a></li>
+            <li><a href="copa2026.html">⚽ Copa 2026</a></li>
         </ul>
     </nav>
 
     <!-- ===== HERO ===== -->
     <div class="eixo-page">
+        <nav class="breadcrumb" aria-label="Navegação estrutural">
+            <a href="../index.html">Início</a>
+            <span class="breadcrumb-separator" aria-hidden="true">/</span>
+            <span class="breadcrumb-current">Ciências Humanas</span>
+        </nav>
+
         <section class="eixo-hero">
             <span class="hero-icon">🌍</span>
             <div class="eixo-number">Eixo I</div>
@@ -114,10 +121,27 @@
         </div>
     </div>
 
-    <!-- ===== FOOTER ===== -->
-    <div style="margin-top:3rem;">
-        <a href="../index.html" class="back-btn" style="margin-left:2rem;">← Voltar ao Início</a>
-    </div>
+    <!-- ===== PAGE NAVIGATION ===== -->
+    <nav class="page-nav" aria-label="Navegação entre eixos">
+        <a href="../index.html" class="page-nav-link prev" aria-label="Anterior: Início">
+            <span aria-hidden="true">←</span> Voltar ao Início
+        </a>
+        <div class="page-nav-center">
+            <div class="page-indicator" role="tablist" aria-label="Eixos temáticos">
+                <button class="page-dot" role="tab" aria-selected="false" aria-label="Página inicial" onclick="location.href='../index.html'"></button>
+                <button class="page-dot active" role="tab" aria-selected="true" aria-label="Ciências Humanas"></button>
+                <button class="page-dot" role="tab" aria-selected="false" aria-label="Linguagens" onclick="location.href='linguagens.html'"></button>
+                <button class="page-dot" role="tab" aria-selected="false" aria-label="Matemática" onclick="location.href='matematica.html'"></button>
+                <button class="page-dot" role="tab" aria-selected="false" aria-label="Ciências da Natureza" onclick="location.href='natureza.html'"></button>
+                <button class="page-dot" role="tab" aria-selected="false" aria-label="Base Técnica" onclick="location.href='tecnico.html'"></button>
+            </div>
+            <p class="page-info">Eixo 1 de 5</p>
+        </div>
+        <a href="linguagens.html" class="page-nav-link next" aria-label="Próximo: Linguagens">
+            Próximo: Linguagens <span aria-hidden="true">→</span>
+        </a>
+    </nav>
+
     <footer class="footer">
         <span class="flag">🇬🇧</span>
         <p>FEIRA DOS PAÍSES 2026 · TURMA 200 CPG · EIXO I — CIÊNCIAS HUMANAS</p>
