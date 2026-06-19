@@ -142,5 +142,5 @@ A página `copa2026.html` traz a campanha da **Inglaterra na Copa 2026** atualiz
 ---
 
 **Responsável técnico:** Elvey Silva Araujo (200 CPG)
-**Última revisão:** 18/06/2026
+**Última revisão:** 18/06/2026 (rebuild Pages)
 **Apoio:** Grêmio Conecta Jovem — Operação Inglaterra
